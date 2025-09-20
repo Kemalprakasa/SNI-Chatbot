@@ -1,0 +1,379 @@
+{
+  "tire_inventory": [
+    {
+      "id": "TYR001",
+      "brand": "GT Radial",
+      "model": "Champiro ECO",
+      "size": "185/65R15",
+      "type": "passenger_car",
+      "category": "radial",
+      "load_index": 88,
+      "speed_rating": "H",
+      "sni_certification": {
+        "sni_number": "SNI 0098:2009",
+        "certificate_id": "CERT-2024-001",
+        "issue_date": "2024-01-15",
+        "expiry_date": "2027-01-14",
+        "testing_lab": "Balai Besar Logam dan Mesin",
+        "status": "active",
+        "compliance_tests": [
+          "high_speed_performance",
+          "endurance_test",
+          "bead_unseating",
+          "strength_test"
+        ]
+      },
+      "specifications": {
+        "width": 185,
+        "aspect_ratio": 65,
+        "rim_diameter": 15,
+        "construction": "radial",
+        "max_load": 560,
+        "max_pressure": 44,
+        "tread_depth": 8.5,
+        "weight": 8.2
+      },
+      "applications": ["sedan", "hatchback", "small_mpv"],
+      "price": 850000,
+      "stock": 450,
+      "warehouse_location": "A-01-15"
+    },
+    {
+      "id": "TYR002",
+      "brand": "Bridgestone",
+      "model": "Turanza T005A",
+      "size": "205/55R16",
+      "type": "passenger_car", 
+      "category": "radial",
+      "load_index": 91,
+      "speed_rating": "V",
+      "sni_certification": {
+        "sni_number": "SNI 0098:2009",
+        "certificate_id": "CERT-2024-002",
+        "issue_date": "2024-02-20",
+        "expiry_date": "2027-02-19",
+        "testing_lab": "BPPT Testing Center",
+        "status": "active",
+        "compliance_tests": [
+          "high_speed_performance",
+          "endurance_test",
+          "bead_unseating",
+          "strength_test",
+          "wet_grip_test"
+        ]
+      },
+      "specifications": {
+        "width": 205,
+        "aspect_ratio": 55,
+        "rim_diameter": 16,
+        "construction": "radial",
+        "max_load": 615,
+        "max_pressure": 44,
+        "tread_depth": 7.8,
+        "weight": 9.5
+      },
+      "applications": ["sedan", "crossover", "small_suv"],
+      "price": 1250000,
+      "stock": 320,
+      "warehouse_location": "A-02-08"
+    },
+    {
+      "id": "TYR003",
+      "brand": "Dunlop",
+      "model": "Grandtrek AT25",
+      "size": "265/65R17",
+      "type": "suv_4x4",
+      "category": "radial", 
+      "load_index": 112,
+      "speed_rating": "H",
+      "sni_certification": {
+        "sni_number": "SNI 0098:2009",
+        "certificate_id": "CERT-2024-003",
+        "issue_date": "2024-03-10",
+        "expiry_date": "2027-03-09",
+        "testing_lab": "Balai Besar Logam dan Mesin",
+        "status": "active",
+        "compliance_tests": [
+          "high_speed_performance",
+          "endurance_test",
+          "bead_unseating", 
+          "strength_test",
+          "off_road_durability"
+        ]
+      },
+      "specifications": {
+        "width": 265,
+        "aspect_ratio": 65,
+        "rim_diameter": 17,
+        "construction": "radial",
+        "max_load": 1120,
+        "max_pressure": 50,
+        "tread_depth": 11.5,
+        "weight": 18.3
+      },
+      "applications": ["suv", "pickup", "4x4"],
+      "price": 2150000,
+      "stock": 180,
+      "warehouse_location": "B-01-05"
+    },
+    {
+      "id": "TYR004",
+      "brand": "Michelin",
+      "model": "Energy XM2+",
+      "size": "195/65R15",
+      "type": "passenger_car",
+      "category": "radial",
+      "load_index": 91,
+      "speed_rating": "H",
+      "sni_certification": {
+        "sni_number": "SNI 0098:2009",
+        "certificate_id": "CERT-2024-004",
+        "issue_date": "2024-01-25",
+        "expiry_date": "2027-01-24",
+        "testing_lab": "BPPT Testing Center",
+        "status": "active",
+        "compliance_tests": [
+          "high_speed_performance",
+          "endurance_test",
+          "bead_unseating",
+          "strength_test",
+          "rolling_resistance"
+        ]
+      },
+      "specifications": {
+        "width": 195,
+        "aspect_ratio": 65,
+        "rim_diameter": 15,
+        "construction": "radial",
+        "max_load": 615,
+        "max_pressure": 44,
+        "tread_depth": 8.0,
+        "weight": 8.8
+      },
+      "applications": ["sedan", "mpv", "small_suv"],
+      "price": 1050000,
+      "stock": 280,
+      "warehouse_location": "A-01-22"
+    },
+    {
+      "id": "TYR005",
+      "brand": "Gajah Tunggal",
+      "model": "Champiro SX2",
+      "size": "90/90-14",
+      "type": "motorcycle",
+      "category": "bias",
+      "load_index": 46,
+      "speed_rating": "P",
+      "sni_certification": {
+        "sni_number": "SNI 3925:2015",
+        "certificate_id": "CERT-2024-005",
+        "issue_date": "2024-02-15",
+        "expiry_date": "2027-02-14",
+        "testing_lab": "Balai Besar Logam dan Mesin",
+        "status": "active",
+        "compliance_tests": [
+          "high_speed_performance",
+          "endurance_test", 
+          "strength_test",
+          "motorcycle_specific_test"
+        ]
+      },
+      "specifications": {
+        "width": 90,
+        "aspect_ratio": 90,
+        "rim_diameter": 14,
+        "construction": "bias",
+        "max_load": 150,
+        "max_pressure": 33,
+        "tread_depth": 5.2,
+        "weight": 2.8
+      },
+      "applications": ["scooter", "small_motorcycle"],
+      "price": 280000,
+      "stock": 850,
+      "warehouse_location": "C-01-10"
+    },
+    {
+      "id": "TYR006",
+      "brand": "Goodyear",
+      "model": "Assurance Triplemax 2",
+      "size": "215/60R16",
+      "type": "passenger_car",
+      "category": "radial",
+      "load_index": 95,
+      "speed_rating": "V",
+      "sni_certification": {
+        "sni_number": "SNI 0098:2009",
+        "certificate_id": "CERT-2024-006",
+        "issue_date": "2024-03-05",
+        "expiry_date": "2027-03-04",
+        "testing_lab": "BPPT Testing Center",
+        "status": "pending_renewal",
+        "compliance_tests": [
+          "high_speed_performance",
+          "endurance_test",
+          "bead_unseating",
+          "strength_test",
+          "aquaplaning_resistance"
+        ]
+      },
+      "specifications": {
+        "width": 215,
+        "aspect_ratio": 60,
+        "rim_diameter": 16,
+        "construction": "radial",
+        "max_load": 690,
+        "max_pressure": 44,
+        "tread_depth": 8.2,
+        "weight": 10.1
+      },
+      "applications": ["sedan", "mpv", "crossover"],
+      "price": 1380000,
+      "stock": 195,
+      "warehouse_location": "A-03-12"
+    },
+    {
+      "id": "TYR007",
+      "brand": "Continental",
+      "model": "ContiPremiumContact 6",
+      "size": "225/45R18",
+      "type": "passenger_car",
+      "category": "radial",
+      "load_index": 95,
+      "speed_rating": "Y",
+      "sni_certification": {
+        "sni_number": "SNI 0098:2009",
+        "certificate_id": "CERT-2024-007", 
+        "issue_date": "2024-01-30",
+        "expiry_date": "2027-01-29",
+        "testing_lab": "Balai Besar Logam dan Mesin",
+        "status": "active",
+        "compliance_tests": [
+          "high_speed_performance",
+          "endurance_test",
+          "bead_unseating",
+          "strength_test",
+          "ultra_high_performance"
+        ]
+      },
+      "specifications": {
+        "width": 225,
+        "aspect_ratio": 45,
+        "rim_diameter": 18,
+        "construction": "radial",
+        "max_load": 690,
+        "max_pressure": 51,
+        "tread_depth": 7.5,
+        "weight": 11.8
+      },
+      "applications": ["luxury_sedan", "sports_car", "premium_suv"],
+      "price": 2850000,
+      "stock": 95,
+      "warehouse_location": "A-04-03"
+    },
+    {
+      "id": "TYR008",
+      "brand": "Pirelli",
+      "model": "Scorpion Verde",
+      "size": "235/55R19",
+      "type": "suv_crossover",
+      "category": "radial",
+      "load_index": 101,
+      "speed_rating": "V",
+      "sni_certification": {
+        "sni_number": "SNI 0098:2009",
+        "certificate_id": "CERT-2024-008",
+        "issue_date": "2024-02-28",
+        "expiry_date": "2027-02-27",
+        "testing_lab": "BPPT Testing Center",
+        "status": "expired",
+        "compliance_tests": [
+          "high_speed_performance",
+          "endurance_test",
+          "bead_unseating",
+          "strength_test"
+        ]
+      },
+      "specifications": {
+        "width": 235,
+        "aspect_ratio": 55,
+        "rim_diameter": 19,
+        "construction": "radial",
+        "max_load": 825,
+        "max_pressure": 50,
+        "tread_depth": 8.8,
+        "weight": 14.2
+      },
+      "applications": ["premium_suv", "crossover", "luxury_mpv"],
+      "price": 3250000,
+      "stock": 45,
+      "warehouse_location": "B-02-07"
+    }
+  ],
+  "sni_standards": {
+    "SNI 0098:2009": {
+      "title": "Ban pneumatik untuk kendaraan penumpang",
+      "scope": "Passenger car pneumatic tires",
+      "applicable_to": ["passenger_car", "light_commercial"],
+      "key_requirements": [
+        "Minimum load carrying capacity",
+        "Maximum speed capability", 
+        "Endurance performance",
+        "High speed performance",
+        "Strength requirements",
+        "Bead unseating resistance"
+      ],
+      "test_conditions": {
+        "temperature": "38°C ± 3°C",
+        "pressure": "As specified on tire",
+        "load": "According to load index"
+      }
+    },
+    "SNI 3925:2015": {
+      "title": "Ban luar untuk sepeda motor dan kendaraan roda tiga",
+      "scope": "Motorcycle and three-wheel vehicle tires", 
+      "applicable_to": ["motorcycle", "scooter", "three_wheel"],
+      "key_requirements": [
+        "Load carrying capacity",
+        "Speed performance",
+        "Endurance test",
+        "Strength test",
+        "Bead retention"
+      ],
+      "test_conditions": {
+        "temperature": "38°C ± 3°C",
+        "pressure": "As marked on tire",
+        "load": "According to load rating"
+      }
+    }
+  },
+  "testing_laboratories": [
+    {
+      "name": "Balai Besar Logam dan Mesin",
+      "location": "Bandung, Jawa Barat",
+      "accreditation": "KAN LP-643-IDN",
+      "specialization": ["automotive_components", "tire_testing"],
+      "contact": {
+        "phone": "+62-22-7207121",
+        "email": "info@bblm.go.id"
+      }
+    },
+    {
+      "name": "BPPT Testing Center",
+      "location": "Serpong, Banten", 
+      "accreditation": "KAN LP-298-IDN",
+      "specialization": ["tire_performance", "material_testing"],
+      "contact": {
+        "phone": "+62-21-7560545",
+        "email": "testing@bppt.go.id"
+      }
+    }
+  ],
+  "compliance_status": {
+    "active": "Certificate valid and in compliance",
+    "pending_renewal": "Certificate near expiry, renewal in process",
+    "expired": "Certificate expired, product cannot be sold",
+    "suspended": "Certificate suspended due to non-compliance",
+    "revoked": "Certificate permanently revoked"
+  }
+}

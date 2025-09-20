@@ -1,0 +1,62 @@
+[
+  {
+    "nama": "Bimo",
+    "username": "bimo123",
+    "password": "password123",
+    "nomor_kartu": "123456",
+    "saldo": 322000501,
+    "pin": "123456",
+    "umur": 30,
+    "gender": "Laki-laki",
+    "city": "Jakarta",
+    "pekerjaan": "Software Engineer"
+  },
+  {
+    "nama": "Bey",
+    "username": "bey123",
+    "password": "password123",
+    "nomor_kartu": "123456",
+    "saldo": 220000000,
+    "pin": "123456",
+    "umur": 28,
+    "gender": "Laki-laki",
+    "city": "Jakarta",
+    "pekerjaan": "Product Manager"
+  },
+  {
+    "nama": "Sarah",
+    "username": "sarah123",
+    "password": "password123",
+    "nomor_kartu": "123456",
+    "saldo": 150000000,
+    "pin": "123456",
+    "umur": 26,
+    "gender": "Perempuan",
+    "city": "Jakarta",
+    "pekerjaan": "Graphic Designer"
+  },
+  {
+    "nama": "Abe",
+    "username": "abe123",
+    "password": "password123",
+    "nomor_kartu": "123456",
+    "saldo": 9000000,
+    "pin": "123456",
+    "umur": 18,
+    "gender": "Laki-laki",
+    "city": "Jakarta",
+    "pekerjaan": "Pelajar"
+  },
+  {
+    "nama": "Eko",
+    "username": "eko123",
+    "password": "password123",
+    "nomor_kartu": "123456",
+    "saldo": 90000000,
+    "pin": "123456",
+    "umur": 29,
+    "gender": "Laki-laki",
+    "city": "Jakarta",
+    "pekerjaan": "Sales Executive"
+  }
+]
