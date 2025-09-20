@@ -1,0 +1,608 @@
+2025-09-19 16:39:21,380 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:39:21,453 - sniAssistant - INFO - Successfully loaded PDF with 4 pages
+2025-09-19 16:39:21,454 - sniAssistant - INFO - Split text into 2 chunks
+2025-09-19 16:39:22,188 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 16:39:22,991 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 16:39:23,310 - sniAssistant - INFO - Successfully created vector store
+2025-09-19 16:40:07,936 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:40:07,993 - sniAssistant - INFO - Successfully loaded PDF with 4 pages
+2025-09-19 16:40:07,993 - sniAssistant - INFO - Split text into 2 chunks
+2025-09-19 16:40:08,436 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 16:40:09,188 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 16:40:09,227 - sniAssistant - INFO - Successfully created vector store
+2025-09-19 16:40:11,444 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:40:11,903 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:40:11,908 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:40:12,701 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:40:16,380 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:40:16,831 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:40:16,833 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:40:18,606 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:40:18,613 - sniAssistant - ERROR - Error in run_conversation: Object of type datetime is not JSON serializable
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 163, in run_conversation
+    "content": json.dumps(function_response),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\json\__init__.py", line 231, in dumps
+    return _default_encoder.encode(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+2025-09-19 16:42:12,822 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:42:12,879 - sniAssistant - INFO - Successfully loaded PDF with 4 pages
+2025-09-19 16:42:12,880 - sniAssistant - INFO - Split text into 2 chunks
+2025-09-19 16:42:13,424 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 16:42:14,661 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 16:42:14,748 - sniAssistant - INFO - Successfully created vector store
+2025-09-19 16:42:19,692 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:42:20,117 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:42:20,120 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:42:21,140 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:42:26,651 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:42:27,097 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:42:27,100 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:42:28,449 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:42:28,457 - sniAssistant - ERROR - Error in run_conversation: Object of type datetime is not JSON serializable
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 163, in run_conversation
+    "content": json.dumps(function_response),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\json\__init__.py", line 231, in dumps
+    return _default_encoder.encode(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+2025-09-19 16:43:41,885 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:43:41,936 - sniAssistant - INFO - Successfully loaded PDF with 4 pages
+2025-09-19 16:43:41,936 - sniAssistant - INFO - Split text into 2 chunks
+2025-09-19 16:43:42,379 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 16:43:43,284 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 16:43:43,323 - sniAssistant - INFO - Successfully created vector store
+2025-09-19 16:43:48,403 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:43:48,834 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:43:48,841 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:43:49,762 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:43:51,667 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:43:52,100 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:43:52,103 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:43:53,158 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:44:02,389 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:46:29,670 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:46:29,723 - sniAssistant - INFO - Successfully loaded PDF with 4 pages
+2025-09-19 16:46:29,723 - sniAssistant - INFO - Split text into 2 chunks
+2025-09-19 16:46:30,208 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 16:46:31,236 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 16:46:31,275 - sniAssistant - INFO - Successfully created vector store
+2025-09-19 16:46:33,195 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:46:33,618 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:46:33,658 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:46:34,790 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:46:39,317 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:46:39,744 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:46:39,747 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:46:40,706 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:46:53,040 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:47:25,205 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:47:25,739 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:47:25,745 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:47:26,845 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:47:28,416 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:47:58,017 - sniAssistant - INFO - Starting new conversation
+2025-09-19 16:47:58,196 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 16:47:58,197 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 16:47:59,556 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:48:01,619 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:48:05,316 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 16:50:07,068 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:50:14,864 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:50:15,072 - sniAssistant - INFO - Successfully loaded PDF with 60 pages
+2025-09-19 16:50:15,072 - sniAssistant - INFO - Split text into 32 chunks
+2025-09-19 16:50:15,622 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 16:50:17,339 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 16:50:18,011 - sniAssistant - INFO - Successfully created vector store
+2025-09-19 16:50:34,694 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:50:34,830 - sniAssistant - INFO - Successfully loaded PDF with 60 pages
+2025-09-19 16:50:34,844 - sniAssistant - INFO - Split text into 32 chunks
+2025-09-19 16:50:35,335 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 16:50:37,527 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 16:51:31,239 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:51:31,365 - sniAssistant - INFO - Successfully loaded PDF with 4 pages
+2025-09-19 16:51:31,366 - sniAssistant - INFO - Split text into 0 chunks
+2025-09-19 16:51:31,906 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 16:51:32,117 - sniAssistant - ERROR - Error in load_and_process_pdf: list index out of range in upsert.
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 72, in load_and_process_pdf
+    vector_store = Chroma.from_texts(
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 1190, in from_texts
+    chroma_collection.add_texts(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 581, in add_texts
+    self._collection.upsert(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\Collection.py", line 334, in upsert
+    upsert_request = self._validate_and_prepare_upsert_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 93, in wrapper
+    raise type(e)(msg).with_traceback(e.__traceback__)
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range in upsert.
+2025-09-19 16:51:32,121 - sniAssistant - ERROR - Failed to load vector store: list index out of range in upsert.
+2025-09-19 16:52:26,051 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 16:52:26,152 - sniAssistant - INFO - Successfully loaded PDF with 28 pages
+2025-09-19 16:52:26,152 - sniAssistant - INFO - Split text into 0 chunks
+2025-09-19 16:52:26,604 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 16:52:26,801 - sniAssistant - ERROR - Error in load_and_process_pdf: list index out of range in upsert.
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 72, in load_and_process_pdf
+    vector_store = Chroma.from_texts(
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 1190, in from_texts
+    chroma_collection.add_texts(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 581, in add_texts
+    self._collection.upsert(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\Collection.py", line 334, in upsert
+    upsert_request = self._validate_and_prepare_upsert_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 93, in wrapper
+    raise type(e)(msg).with_traceback(e.__traceback__)
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range in upsert.
+2025-09-19 16:52:26,801 - sniAssistant - ERROR - Failed to load vector store: list index out of range in upsert.
+2025-09-19 18:39:05,408 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 18:39:06,005 - sniAssistant - INFO - Successfully loaded PDF with 28 pages
+2025-09-19 18:39:06,005 - sniAssistant - INFO - Split text into 0 chunks
+2025-09-19 18:39:09,506 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 18:39:10,974 - sniAssistant - ERROR - Error in load_and_process_pdf: list index out of range in upsert.
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 72, in load_and_process_pdf
+    vector_store = Chroma.from_texts(
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 1190, in from_texts
+    chroma_collection.add_texts(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 581, in add_texts
+    self._collection.upsert(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\Collection.py", line 334, in upsert
+    upsert_request = self._validate_and_prepare_upsert_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 93, in wrapper
+    raise type(e)(msg).with_traceback(e.__traceback__)
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range in upsert.
+2025-09-19 18:39:11,002 - sniAssistant - ERROR - Failed to load vector store: list index out of range in upsert.
+2025-09-19 18:41:27,484 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 18:41:27,544 - sniAssistant - INFO - Successfully loaded PDF with 5 pages
+2025-09-19 18:41:27,544 - sniAssistant - INFO - Split text into 0 chunks
+2025-09-19 18:41:29,208 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 18:41:29,960 - sniAssistant - ERROR - Error in load_and_process_pdf: list index out of range in upsert.
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 72, in load_and_process_pdf
+    vector_store = Chroma.from_texts(
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 1190, in from_texts
+    chroma_collection.add_texts(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 581, in add_texts
+    self._collection.upsert(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\Collection.py", line 334, in upsert
+    upsert_request = self._validate_and_prepare_upsert_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 93, in wrapper
+    raise type(e)(msg).with_traceback(e.__traceback__)
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range in upsert.
+2025-09-19 18:41:29,977 - sniAssistant - ERROR - Failed to load vector store: list index out of range in upsert.
+2025-09-19 18:43:43,425 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 18:43:43,479 - sniAssistant - INFO - Successfully loaded PDF with 5 pages
+2025-09-19 18:43:43,479 - sniAssistant - INFO - Split text into 0 chunks
+2025-09-19 18:43:45,383 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 18:43:48,249 - sniAssistant - ERROR - Error in load_and_process_pdf: list index out of range in upsert.
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 72, in load_and_process_pdf
+    vector_store = Chroma.from_texts(
+                   ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 1190, in from_texts
+    chroma_collection.add_texts(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_chroma\vectorstores.py", line 581, in add_texts
+    self._collection.upsert(
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\Collection.py", line 334, in upsert
+    upsert_request = self._validate_and_prepare_upsert_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 93, in wrapper
+    raise type(e)(msg).with_traceback(e.__traceback__)
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 90, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\models\CollectionCommon.py", line 389, in _validate_and_prepare_upsert_request
+    upsert_records = normalize_insert_record_set(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 181, in normalize_insert_record_set
+    base_record_set = normalize_base_record_set(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 158, in normalize_base_record_set
+    embeddings=normalize_embeddings(embeddings),
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\chromadb\api\types.py", line 61, in normalize_embeddings
+    if isinstance(target[0], (int, float)) and not isinstance(target[0], bool):
+                  ~~~~~~^^^
+IndexError: list index out of range in upsert.
+2025-09-19 18:43:48,451 - sniAssistant - ERROR - Failed to load vector store: list index out of range in upsert.
+2025-09-19 18:44:29,740 - sniAssistant - INFO - Attempting to load PDF with primary method...
+2025-09-19 18:44:29,754 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 18:44:29,819 - sniAssistant - INFO - Successfully loaded PDF with 5 pages
+2025-09-19 18:44:29,819 - sniAssistant - ERROR - Validation error: No text content extracted from PDF
+2025-09-19 18:44:29,819 - sniAssistant - WARNING - Primary method failed: Error validasi: No text content extracted from PDF
+2025-09-19 18:44:29,819 - sniAssistant - INFO - Attempting to load PDF with alternative method...
+2025-09-19 18:44:29,825 - sniAssistant - INFO - Starting alternative PDF loading method
+2025-09-19 18:44:29,827 - sniAssistant - INFO - Successfully loaded PDF with 5 pages
+2025-09-19 18:44:29,827 - sniAssistant - INFO - Split into 0 document chunks
+2025-09-19 18:44:29,827 - sniAssistant - ERROR - Error in alternative PDF loading: No document chunks created
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 119, in load_and_process_pdf
+    raise ValueError("No text content extracted from PDF")
+ValueError: No text content extracted from PDF
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 398, in main
+    vector_store = load_and_process_pdf()
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\streamlit\runtime\caching\cache_utils.py", line 217, in __call__
+    return self._get_or_create_cached_value(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\streamlit\runtime\caching\cache_utils.py", line 242, in _get_or_create_cached_value
+    return self._handle_cache_miss(cache, value_key, func_args, func_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\streamlit\runtime\caching\cache_utils.py", line 299, in _handle_cache_miss
+    computed_value = self._info.func(*func_args, **func_kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 184, in load_and_process_pdf
+    raise Exception(f"Error validasi: {str(e)}")
+Exception: Error validasi: No text content extracted from PDF
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 220, in load_and_process_pdf_alternative
+    raise ValueError("No document chunks created")
+ValueError: No document chunks created
+2025-09-19 18:44:29,832 - sniAssistant - ERROR - Alternative method also failed: No document chunks created
+2025-09-19 18:46:31,532 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 18:46:31,532 - sniAssistant - INFO - Step 1: Extracting text with best available method
+2025-09-19 18:46:31,532 - sniAssistant - INFO - Detailed PDF inspection for: PEDOMAN_SNI.pdf
+2025-09-19 18:46:31,532 - sniAssistant - INFO - Testing PyPDFium2Loader...
+2025-09-19 18:46:31,558 - sniAssistant - INFO - PyPDFium2 - Page 1: 0 chars
+2025-09-19 18:46:31,558 - sniAssistant - INFO - PyPDFium2 - Page 2: 0 chars
+2025-09-19 18:46:31,558 - sniAssistant - INFO - PyPDFium2 - Page 3: 0 chars
+2025-09-19 18:46:31,558 - sniAssistant - INFO - PyPDFium2 - Page 4: 0 chars
+2025-09-19 18:46:31,558 - sniAssistant - INFO - PyPDFium2 - Page 5: 0 chars
+2025-09-19 18:46:31,558 - sniAssistant - INFO - PyPDFium2 Total extractable chars: 0
+2025-09-19 18:46:31,561 - sniAssistant - INFO - Testing PyPDFLoader...
+2025-09-19 18:46:32,596 - pypdf._reader - WARNING - incorrect startxref pointer(3)
+2025-09-19 18:46:32,605 - pypdf._reader - WARNING - parsing for Object Streams
+2025-09-19 18:46:32,613 - pypdf._reader - WARNING - found 0 objects within Object(32,0) whereas 15 expected
+2025-09-19 18:46:35,114 - sniAssistant - INFO - PyPDF - Page 1: 0 chars
+2025-09-19 18:46:35,114 - sniAssistant - INFO - PyPDF - Page 2: 0 chars
+2025-09-19 18:46:35,114 - sniAssistant - INFO - PyPDF - Page 3: 0 chars
+2025-09-19 18:46:35,114 - sniAssistant - INFO - PyPDF - Page 4: 0 chars
+2025-09-19 18:46:35,114 - sniAssistant - INFO - PyPDF - Page 5: 0 chars
+2025-09-19 18:46:35,114 - sniAssistant - INFO - PyPDF Total extractable chars: 0
+2025-09-19 18:46:35,114 - sniAssistant - INFO - Using method 'none' which found 0 characters
+2025-09-19 18:46:35,114 - sniAssistant - ERROR - All text extraction methods failed
+2025-09-19 18:46:35,114 - sniAssistant - WARNING - No text extracted with standard methods, trying OCR...
+2025-09-19 18:46:35,114 - sniAssistant - ERROR - OCR not available. Install required packages:
+2025-09-19 18:46:35,114 - sniAssistant - ERROR - pip install PyMuPDF pytesseract pillow
+2025-09-19 18:46:35,114 - sniAssistant - ERROR - Error in load_and_process_pdf: PDF contains no extractable text and OCR is not available
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 291, in load_and_process_pdf
+    raise ValueError("PDF contains no extractable text and OCR is not available")
+ValueError: PDF contains no extractable text and OCR is not available
+2025-09-19 18:47:14,810 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 18:47:14,818 - sniAssistant - INFO - Step 1: Extracting text with best available method
+2025-09-19 18:47:14,820 - sniAssistant - INFO - Detailed PDF inspection for: PEDOMAN_SNI.pdf
+2025-09-19 18:47:14,820 - sniAssistant - INFO - Testing PyPDFium2Loader...
+2025-09-19 18:47:14,983 - sniAssistant - INFO - PyPDFium2 - Page 1: 0 chars
+2025-09-19 18:47:14,983 - sniAssistant - INFO - PyPDFium2 - Page 2: 0 chars
+2025-09-19 18:47:14,983 - sniAssistant - INFO - PyPDFium2 - Page 3: 0 chars
+2025-09-19 18:47:14,983 - sniAssistant - INFO - PyPDFium2 - Page 4: 0 chars
+2025-09-19 18:47:14,983 - sniAssistant - INFO - PyPDFium2 - Page 5: 0 chars
+2025-09-19 18:47:14,983 - sniAssistant - INFO - PyPDFium2 Total extractable chars: 0
+2025-09-19 18:47:14,983 - sniAssistant - INFO - Testing PyPDFLoader...
+2025-09-19 18:47:15,147 - pypdf._reader - WARNING - incorrect startxref pointer(3)
+2025-09-19 18:47:15,152 - pypdf._reader - WARNING - parsing for Object Streams
+2025-09-19 18:47:15,158 - pypdf._reader - WARNING - found 0 objects within Object(32,0) whereas 15 expected
+2025-09-19 18:47:17,392 - sniAssistant - INFO - PyPDF - Page 1: 0 chars
+2025-09-19 18:47:17,392 - sniAssistant - INFO - PyPDF - Page 2: 0 chars
+2025-09-19 18:47:17,392 - sniAssistant - INFO - PyPDF - Page 3: 0 chars
+2025-09-19 18:47:17,392 - sniAssistant - INFO - PyPDF - Page 4: 0 chars
+2025-09-19 18:47:17,392 - sniAssistant - INFO - PyPDF - Page 5: 0 chars
+2025-09-19 18:47:17,392 - sniAssistant - INFO - PyPDF Total extractable chars: 0
+2025-09-19 18:47:17,405 - sniAssistant - INFO - Testing PyMuPDF...
+2025-09-19 18:47:17,409 - sniAssistant - INFO - PyMuPDF - Page 1: 0 chars
+2025-09-19 18:47:17,515 - sniAssistant - INFO - PyMuPDF - Page 2: 0 chars
+2025-09-19 18:47:17,520 - sniAssistant - INFO - PyMuPDF - Page 3: 0 chars
+2025-09-19 18:47:17,532 - sniAssistant - INFO - PyMuPDF - Page 4: 0 chars
+2025-09-19 18:47:17,561 - sniAssistant - INFO - PyMuPDF - Page 5: 0 chars
+2025-09-19 18:47:17,561 - sniAssistant - INFO - PyMuPDF Total extractable chars: 0
+2025-09-19 18:47:17,561 - sniAssistant - INFO - Using method 'none' which found 0 characters
+2025-09-19 18:47:17,561 - sniAssistant - ERROR - All text extraction methods failed
+2025-09-19 18:47:17,561 - sniAssistant - WARNING - No text extracted with standard methods, trying OCR...
+2025-09-19 18:47:17,561 - sniAssistant - INFO - Attempting OCR text extraction...
+2025-09-19 18:47:17,614 - sniAssistant - INFO - Page 1 has no extractable text, trying OCR...
+2025-09-19 18:47:17,743 - sniAssistant - ERROR - OCR extraction failed: name 'io' is not defined
+2025-09-19 18:47:17,745 - sniAssistant - ERROR - Error in load_and_process_pdf: No documents could be extracted from PDF
+Traceback (most recent call last):
+  File "C:\Users\auliyafisis\Documents\llm-bjb-jatis-2\llm-bjb\app.py", line 294, in load_and_process_pdf
+    raise ValueError("No documents could be extracted from PDF")
+ValueError: No documents could be extracted from PDF
+2025-09-19 18:48:52,292 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 18:48:52,298 - sniAssistant - INFO - Step 1: Extracting text with best available method
+2025-09-19 18:48:52,298 - sniAssistant - INFO - Detailed PDF inspection for: SNI Perlindungan Pengendara Kendaraan Bermotor Roda Dua.pdf
+2025-09-19 18:48:52,299 - sniAssistant - INFO - Testing PyPDFium2Loader...
+2025-09-19 18:48:52,350 - sniAssistant - INFO - PyPDFium2 - Page 1: 3140 chars
+2025-09-19 18:48:52,350 - sniAssistant - INFO - Sample from page 1: SNI Perlindungan Pengendara Kendaraan Bermotor Roda Dua & Roda Empat & Safety Di 
+Indonesia pada saat ini sudah ada beberapa regulasi terkait SNI keselamatan pengendara 
+kendaraan bermotor SNI tidak...
+2025-09-19 18:48:52,350 - sniAssistant - INFO - PyPDFium2 - Page 2: 3207 chars
+2025-09-19 18:48:52,350 - sniAssistant - INFO - Sample from page 2: pengendara dalam kecelakaan ataupun terhadap cuaca. Helm, salah satu perlengkapan 
+yang wajib digunakan. Standar Helm SNI 1811:2007, dan amandemennya SNI 
+1811:2007/Amd:2010 menetapkan spesifikasi t...
+2025-09-19 18:48:52,350 - sniAssistant - INFO - PyPDFium2 - Page 3: 3157 chars
+2025-09-19 18:48:52,350 - sniAssistant - INFO - Sample from page 3: bodi mobil yang kuat. Untuk itu mobil perlu dilengkapi teknologi keselamatan dan 
+keamanan bagi penumpangnya. AirBag Sistem, merupakan perangkat lunak cadangan 
+untuk keamanan diri, yang dikembangka...
+2025-09-19 18:48:52,350 - sniAssistant - INFO - PyPDFium2 - Page 4: 3197 chars
+2025-09-19 18:48:52,350 - sniAssistant - INFO - Sample from page 4: Keterangan: SNI berwarna merah adalah SNI yang diberlakukan secara wajib Tempurung 
+Lapisan pengaman Peredam kejut Bingkai helm bantalan bantalan tali pemegang bingkai 
+dagu Pelindung leher Jaring H...
+2025-09-19 18:48:52,350 - sniAssistant - INFO - PyPDFium2 - Page 5: 403 chars
+2025-09-19 18:48:52,350 - sniAssistant - INFO - Sample from page 5: 1326-2005). Lembaga Penilaian Kesesuaian (LPK) Untuk menjamin keselamatan dan 
+keamanan, maka tentunya sistem dan peralatan pendukung keselamatan tersebut perlu 
+diuji dan disertifikasi secara berka...
+2025-09-19 18:48:52,350 - sniAssistant - INFO - PyPDFium2 Total extractable chars: 13104
+2025-09-19 18:48:52,350 - sniAssistant - INFO - Testing PyPDFLoader...
+2025-09-19 18:48:52,801 - sniAssistant - INFO - PyPDF - Page 1: 3103 chars
+2025-09-19 18:48:52,801 - sniAssistant - INFO - Sample from page 1: SNI Perlindungan Pengendara Kendaraan Bermotor Roda Dua & Roda Empat & Safety Di 
+Indonesia pada saat ini sudah ada beberapa regulasi terkait SNI keselamatan pengendara 
+kendaraan bermotor SNI tidak h...
+2025-09-19 18:48:52,801 - sniAssistant - INFO - PyPDF - Page 2: 3172 chars
+2025-09-19 18:48:52,801 - sniAssistant - INFO - Sample from page 2: pengendara dalam kecelakaan ataupun terhadap cuaca. Helm, salah satu perlengkapan 
+yang wajib digunakan. Standar Helm SNI 1811:2007, dan amandemennya SNI 
+1811:2007/Amd:2010 menetapkan spesifikasi tek...
+2025-09-19 18:48:52,801 - sniAssistant - INFO - PyPDF - Page 3: 3120 chars
+2025-09-19 18:48:52,801 - sniAssistant - INFO - Sample from page 3: bodi mobil yang kuat. Untuk itu mobil perlu dilengkapi teknologi keselamatan dan 
+keamanan bagi penumpangnya. AirBag Sistem, merupakan perangkat lunak cadangan 
+untuk keamanan diri, yang dikembangkan ...
+2025-09-19 18:48:52,801 - sniAssistant - INFO - PyPDF - Page 4: 3163 chars
+2025-09-19 18:48:52,801 - sniAssistant - INFO - Sample from page 4: Keterangan: SNI berwarna merah adalah SNI yang diberlakukan secara wajib Tempurung 
+Lapisan pengaman Peredam kejut Bingkai helm bantalan bantalan tali pemegang bingkai 
+dagu Pelindung leher Jaring Hel...
+2025-09-19 18:48:52,801 - sniAssistant - INFO - PyPDF - Page 5: 399 chars
+2025-09-19 18:48:52,801 - sniAssistant - INFO - Sample from page 5: 1326-2005). Lembaga Penilaian Kesesuaian (LPK) Untuk menjamin keselamatan dan 
+keamanan, maka tentunya sistem dan peralatan pendukung keselamatan tersebut perlu 
+diuji dan disertifikasi secara berkala...
+2025-09-19 18:48:52,801 - sniAssistant - INFO - PyPDF Total extractable chars: 12957
+2025-09-19 18:48:52,801 - sniAssistant - INFO - Testing PyMuPDF...
+2025-09-19 18:48:52,833 - sniAssistant - INFO - PyMuPDF - Page 1: 3103 chars
+2025-09-19 18:48:52,833 - sniAssistant - INFO - Sample from page 1: SNI Perlindungan Pengendara Kendaraan Bermotor Roda Dua & Roda Empat & Safety Di 
+Indonesia pada saat ini sudah ada beberapa regulasi terkait SNI keselamatan pengendara 
+kendaraan bermotor SNI tidak h...
+2025-09-19 18:48:52,855 - sniAssistant - INFO - PyMuPDF - Page 2: 3172 chars
+2025-09-19 18:48:52,857 - sniAssistant - INFO - Sample from page 2: pengendara dalam kecelakaan ataupun terhadap cuaca. Helm, salah satu perlengkapan 
+yang wajib digunakan. Standar Helm SNI 1811:2007, dan amandemennya SNI 
+1811:2007/Amd:2010 menetapkan spesifikasi tek...
+2025-09-19 18:48:52,860 - sniAssistant - INFO - PyMuPDF - Page 3: 3120 chars
+2025-09-19 18:48:52,868 - sniAssistant - INFO - Sample from page 3: bodi mobil yang kuat. Untuk itu mobil perlu dilengkapi teknologi keselamatan dan 
+keamanan bagi penumpangnya. AirBag Sistem, merupakan perangkat lunak cadangan 
+untuk keamanan diri, yang dikembangkan ...
+2025-09-19 18:48:52,878 - sniAssistant - INFO - PyMuPDF - Page 4: 3162 chars
+2025-09-19 18:48:52,878 - sniAssistant - INFO - Sample from page 4: Keterangan: SNI berwarna merah adalah SNI yang diberlakukan secara wajib Tempurung 
+Lapisan pengaman Peredam kejut Bingkai helm bantalan bantalan tali pemegang bingkai 
+dagu Pelindung leher Jaring Hel...
+2025-09-19 18:48:52,892 - sniAssistant - INFO - PyMuPDF - Page 5: 399 chars
+2025-09-19 18:48:52,894 - sniAssistant - INFO - Sample from page 5: 1326-2005). Lembaga Penilaian Kesesuaian (LPK) Untuk menjamin keselamatan dan 
+keamanan, maka tentunya sistem dan peralatan pendukung keselamatan tersebut perlu 
+diuji dan disertifikasi secara berkala...
+2025-09-19 18:48:52,896 - sniAssistant - INFO - PyMuPDF Total extractable chars: 12956
+2025-09-19 18:48:52,896 - sniAssistant - INFO - Using method 'pymupdf' which found 12956 characters
+2025-09-19 18:48:52,927 - sniAssistant - INFO - PyMuPDF extracted text from 5 pages
+2025-09-19 18:48:52,927 - sniAssistant - INFO - Page 1 content length: 3103
+2025-09-19 18:48:52,927 - sniAssistant - INFO - Page 2 content length: 3172
+2025-09-19 18:48:52,927 - sniAssistant - INFO - Page 3 content length: 3120
+2025-09-19 18:48:52,927 - sniAssistant - INFO - Page 4 content length: 3162
+2025-09-19 18:48:52,933 - sniAssistant - INFO - Page 5 content length: 399
+2025-09-19 18:48:52,934 - sniAssistant - INFO - Total text length: 12966 characters
+2025-09-19 18:48:52,936 - sniAssistant - INFO - Split text into 17 chunks
+2025-09-19 18:48:52,938 - sniAssistant - INFO - Valid chunks: 17
+2025-09-19 18:48:52,938 - sniAssistant - INFO - Sample chunk: SNI Perlindungan Pengendara Kendaraan Bermotor Roda Dua & Roda Empat & Safety Di 
+Indonesia pada saat ini sudah ada beberapa regulasi terkait SNI kese...
+2025-09-19 18:48:55,047 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 18:48:58,549 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 18:49:56,270 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 18:49:56,335 - sniAssistant - INFO - Successfully loaded PDF with 4 pages
+2025-09-19 18:49:56,335 - sniAssistant - INFO - Split text into 2 chunks
+2025-09-19 18:49:57,979 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 18:49:59,887 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 18:50:00,793 - sniAssistant - INFO - Successfully created vector store
+2025-09-19 18:50:10,642 - sniAssistant - INFO - Starting new conversation
+2025-09-19 18:50:10,894 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 18:50:10,896 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 18:50:12,734 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-19 21:05:11,436 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-19 21:05:12,334 - sniAssistant - INFO - Successfully loaded PDF with 4 pages
+2025-09-19 21:05:12,335 - sniAssistant - INFO - Split text into 2 chunks
+2025-09-19 21:05:15,715 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-19 21:05:17,956 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-19 21:05:18,200 - sniAssistant - INFO - Successfully created vector store
+2025-09-19 21:05:32,987 - sniAssistant - INFO - Starting new conversation
+2025-09-19 21:05:33,185 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-19 21:05:33,187 - sniAssistant - INFO - Initialized 5 tools
+2025-09-19 21:05:34,441 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"

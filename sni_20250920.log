@@ -1,0 +1,21 @@
+2025-09-20 09:07:11,710 - sniAssistant - INFO - Starting PDF loading and processing
+2025-09-20 09:07:12,560 - sniAssistant - INFO - Successfully loaded PDF with 4 pages
+2025-09-20 09:07:12,561 - sniAssistant - INFO - Split text into 2 chunks
+2025-09-20 09:07:26,604 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-20 09:07:45,932 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-20 09:07:46,308 - sniAssistant - INFO - Successfully created vector store
+2025-09-20 09:08:31,065 - sniAssistant - INFO - Starting new conversation
+2025-09-20 09:08:33,714 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-20 09:08:33,744 - sniAssistant - INFO - Initialized 5 tools
+2025-09-20 09:08:35,381 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 09:08:41,792 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 09:09:21,615 - sniAssistant - INFO - Starting new conversation
+2025-09-20 09:09:23,401 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-20 09:09:23,408 - sniAssistant - INFO - Initialized 5 tools
+2025-09-20 09:09:24,555 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 09:09:28,219 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 09:39:33,567 - sniAssistant - INFO - Starting new conversation
+2025-09-20 09:39:35,135 - sniAssistant - INFO - Using model: gpt-4o
+2025-09-20 09:39:35,159 - sniAssistant - INFO - Initialized 5 tools
+2025-09-20 09:39:36,695 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-20 09:39:45,949 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
